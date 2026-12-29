@@ -1,0 +1,1 @@
+Os relatórios gerados pelo agente ficam nesta pasta.

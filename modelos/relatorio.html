@@ -7,29 +7,37 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-  :root { --navy:#0B1F33; --card:#112B45; --cream:#F4EFE6; --gold:#C4A36A; --emerald:#2EE59D; --coral:#FF5C6C; }
+  :root { --fundo:#F4EFE6; --card:#FFFFFF; --texto:#22211E; --suave:#514D45; --linha:#EEEAE2; --borda:#E4DDD0; --dourado:#8A5700; --verde:#07845E; --coral:#B42318; --azul:#2563EB; }
   * { box-sizing: border-box; }
-  body { margin:0; background:var(--navy); color:var(--cream); font-family: Inter, "Segoe UI", Arial, sans-serif; line-height:1.55; }
+  html { color-scheme: light; }
+  body { margin:0; background:var(--fundo); color:var(--texto); font-family: Inter, "Segoe UI", Arial, sans-serif; line-height:1.55; }
   main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 60px; }
-  header { text-align:center; padding: 28px 16px; border-bottom: 2px solid var(--gold); margin-bottom: 22px; }
-  header h1 { margin: 0 0 6px; font-weight: 800; font-size: 2.1rem; }
-  header .sub { color: var(--gold); font-weight: 500; }
-  .fonte { text-align:center; font-size: .9rem; opacity:.85; }
-  .exemplo { background: var(--coral); color: #fff; text-align:center; font-weight:700; padding: 8px; border-radius: 10px; margin-bottom: 16px; }
-  section { background: var(--card); border-radius: 16px; padding: 22px 24px; margin: 22px 0; overflow-x: auto; }
-  h2 { color: var(--gold); font-weight: 800; margin-top: 0; }
-  h3 { color: var(--cream); }
-  table { width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: .9rem; }
-  th, td { text-align: left; padding: 8px 8px; border-bottom: 1px solid rgba(244,239,230,.15); vertical-align: top; }
-  th { color: var(--gold); font-weight: 700; }
-  .pos { color: var(--emerald); font-weight: 700; }
+  header { text-align:left; padding: 12px 4px 20px; border-bottom: 1px solid var(--borda); margin-bottom: 18px; }
+  header h1 { margin: 0 0 8px; color:var(--texto); font-weight: 800; font-size: 2.4rem; line-height:1.15; letter-spacing:-.025em; }
+  header .sub { color: var(--suave); font-weight: 500; }
+  .fonte { text-align:left; padding:0 4px; font-size: .9rem; color:var(--suave); }
+  .exemplo { background:#FFF1CC; color:#684800; border:1px solid #E8CF8E; text-align:center; font-weight:700; padding: 8px; border-radius: 10px; margin-bottom: 16px; }
+  section { background: var(--card); border:1px solid var(--borda); border-radius: 20px; box-shadow:0 8px 24px rgba(54,43,26,.06); padding: 22px 24px; margin: 22px 0; overflow-x: auto; }
+  h2 { color: var(--texto); font-weight: 800; margin-top: 0; letter-spacing:-.015em; }
+  h3 { color: #8A5700; }
+  strong { font-weight:700; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-size: .95rem; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--linha); vertical-align: top; }
+  th { color: var(--suave); background:#FAF9F6; font-weight: 700; border-bottom-color:var(--borda); }
+  tr:last-child td { border-bottom:0; }
+  .pos { color: var(--verde); font-weight: 700; }
   .neg { color: var(--coral); font-weight: 700; }
-  code, pre { background: rgba(0,0,0,.25); border-radius: 8px; padding: 2px 6px; }
+  code, pre { background: #F4EFE6; color:var(--texto); border-radius: 8px; padding: 2px 6px; }
   pre { padding: 14px; overflow-x: auto; }
-  blockquote { border-left: 3px solid var(--gold); margin: 10px 0; padding: 4px 14px; opacity: .9; }
-  a { color: var(--emerald); }
-  footer { text-align:center; margin-top: 36px; font-size: .9rem; opacity: .85; }
-  footer .assinatura { color: var(--gold); font-weight: 700; margin-top: 6px; }
+  blockquote { border-left: 3px solid #C98200; background:#FFF9EC; color:var(--suave); margin: 10px 0; padding: 4px 14px; }
+  a { color: var(--azul); }
+  footer { text-align:center; margin-top: 36px; font-size: .9rem; color:var(--suave); }
+  footer .assinatura { color: var(--texto); font-weight: 700; margin-top: 6px; }
+  @media (max-width: 600px) {
+    main { padding:20px 12px 36px; }
+    header h1 { font-size:1.8rem; }
+    section { padding:16px 14px; }
+  }
 </style>
 </head>
 <body>
